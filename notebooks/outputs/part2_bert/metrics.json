@@ -1,0 +1,14 @@
+{
+  "trainer_eval": {
+    "eval_loss": 0.2857951521873474,
+    "eval_accuracy": 0.9106,
+    "eval_precision": 0.8920863309352518,
+    "eval_recall": 0.9356632247815727,
+    "eval_f1": 0.913355301415003,
+    "eval_runtime": 327.6226,
+    "eval_samples_per_second": 15.261,
+    "eval_steps_per_second": 0.955,
+    "epoch": 1.0
+  },
+  "accuracy": 0.9106
+}

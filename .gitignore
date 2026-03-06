@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+data/*.csv
+data/*.zip
+
+outputs/part2_bert/model/
+.cache/
+notebooks/outputs/part2_bert/model/
+notebooks/outputs/**/model/
+outputs/part2_bert/model/
+outputs/**/model/
+*.bin
+*.safetensors
